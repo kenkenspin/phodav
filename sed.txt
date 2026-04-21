@@ -1,0 +1,16 @@
+154:mux_pushed_client_cb (GObject *source_object,
+171:  start_mux_read (mux_istream);
+175:mux_data_read_cb (GObject      *source_object,
+203:        G_PRIORITY_DEFAULT, cancel, mux_pushed_client_cb, client_ref (c));
+205:  else
+206:    start_mux_read (mux_istream);
+224:                                 cancel, mux_data_read_cb, NULL);
+408:#else
+532:  else
+558:  else
+660:#else
+663:#else
+680:  start_mux_read (mux_istream);
+706:#else
+818:#else
+863:    } else
